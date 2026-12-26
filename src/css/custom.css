@@ -132,3 +132,106 @@ main h3.newsrelease-title {
 .no-event {
   color: #777;
 }
+
+/* 新刊紹介 */
+.list-grid1 .featured-book {
+  grid-column: 1 / -1;
+}
+
+.list-grid1 .featured-book figure img[src*="/images/books/"] {
+  width: 100%;
+  max-height: none;
+  margin-bottom: 0;
+}
+
+@media screen and (min-width: 768px) {
+  .list-grid1 .featured-book {
+    grid-template-columns: 45% 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 2rem;
+    align-items: center;
+  }
+
+  .featured-book figure {
+    grid-row: 1 / 3;
+  }
+
+  .featured-book .text {
+    align-self: end;
+  }
+
+  .list-grid1 .featured-book h4 {
+    font-size: clamp(1rem, 2vw, 1.5rem);
+    color: #173348;
+  }
+
+  .featured-book .btn {
+    align-self: start;
+  }
+}
+
+#container:has(.book) > header {
+  background: #fff;
+}
+
+.book {
+  display: grid;
+  grid-template-columns: 36% 1fr;
+  gap: 5%;
+  max-width: 60rem;
+  margin: 0 auto 3rem;
+  padding-top: 1rem;
+}
+
+.book figure {
+  text-align: center;
+  font-size: 0.8rem;
+}
+
+.book img {
+  box-shadow: 0 0.5rem 1.2rem #17334826;
+  margin-bottom: 0.75rem;
+}
+
+.book h2 {
+  margin: 0;
+  color: #173348;
+  font-size: clamp(1.35rem, 4vw, 2.4rem);
+  letter-spacing: 0.03em;
+  line-height: 1.4;
+}
+
+.book-info {
+  padding-left: 1rem;
+  border-left: 4px solid var(--primary-color);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.book strong span {
+  display: inline-block;
+}
+
+.book h3 {
+  margin: 0 0 0.5rem;
+  border-color: var(--primary-color);
+}
+
+.book ol {
+  columns: 2 13rem;
+  padding-left: 1.6rem;
+  font-size: 0.9rem;
+}
+
+@media screen and (max-width: 767px) {
+  .book {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding-top: 0;
+  }
+
+  .book figure {
+    width: min(75%, 16rem);
+    margin: auto;
+  }
+}
