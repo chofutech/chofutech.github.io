@@ -517,6 +517,16 @@ main h3.newsrelease-title {
   font-weight: 600;
 }
 
+.fs-models a.fs-battery {
+  color: inherit;
+  text-decoration: underline dotted #91a5ae 1px;
+}
+
+.fs-models a.fs-battery:hover, .fs-models a.fs-battery:focus-visible {
+  color: #006b79;
+  text-decoration: underline;
+}
+
 .fs-models a.fs-button {
   padding-inline: 1em;
   font-size: 15px;

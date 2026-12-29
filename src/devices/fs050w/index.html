@@ -7,6 +7,7 @@ models:
     type: 前カバー式
     capacity: "10,000"
     battery: Pro SLIM SS
+    battery_url: https://link.amazon/B08dJQdd0
     dimensions: 86 × 134 × 43
     tag: AirTag専用（左側）
   - id: trio
@@ -80,7 +81,14 @@ models:
                     <p class="fs-brand">{% if model.id == 'top' %}調布技研{% else %}調布技研 × ひなたん写真館{% endif %}</p>
                     <dl>
                         <dt>対応バッテリー</dt>
-                        <dd>CIO SMARTCOBY <wbr>{{ model.battery }}</dd>
+                        {% capture battery_name %}CIO SMARTCOBY <wbr>{{ model.battery }}{% endcapture %}
+                        <dd>
+                            {% if model.battery_url %}
+                            <a href="{{ model.battery_url }}" class="fs-battery" title="Amazonで見る">{{ battery_name }}</a>
+                            {% else %}
+                            {{ battery_name }}
+                            {% endif %}
+                        </dd>
                         <dt>外形寸法（幅 × 高さ × 奥行）</dt>
                         <dd>約 {{ model.dimensions }} mm</dd>
                         <dt>タグ収納部</dt>
