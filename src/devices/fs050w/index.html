@@ -1,0 +1,122 @@
+---
+layout: default
+title: FS050W対応 キャリングケース | デバイス開発 | 調布技研
+description: WiFiルーター FS050WとCIOのモバイルバッテリーをひとつに。コスプレイヤーアイドルひなたんがデザインした前カバー式2種と上ぶた式の仕様、組み立てガイドをご紹介します。
+models:
+  - id: slim
+    type: 前カバー式
+    capacity: "10,000"
+    battery: Pro SLIM SS
+    dimensions: 86 × 134 × 43
+    tag: AirTag専用（左側）
+  - id: trio
+    type: 前カバー式
+    capacity: "20,000"
+    battery: TRIO 67W SS
+    dimensions: 83 × 134 × 56.4
+    tag: AirTag専用（上端中央）
+  - id: top
+    type: 上ぶた式
+    capacity: "20,000"
+    battery: TRIO 67W SS
+    dimensions: 88 × 133.8 × 53
+    tag: AirTagほか（目安 53 × 39 × 8.5 mm以下）
+---
+
+<div id="contents">
+    <main class="fs-case">
+        <section class="fs-hero">
+            <div>
+                <p class="fs-kicker">FS050W 対応</p>
+                <h2>もう、カバンの中で<br>バラけない。</h2>
+                <p class="fs-name">WiFiルーターとモバイルバッテリーを<wbr>一緒に運べるキャリングケース</p>
+                <div class="fs-actions">
+                    <a class="fs-button" href="#lineup">対応モデルを選ぶ <span aria-hidden="true">↓</span></a>
+                    <a href="assembly.pdf" download>組み立てガイド（PDF）</a>
+                </div>
+            </div>
+            <figure>
+                <img src="lineup.webp" alt="左から前カバー式の10,000 mAh用と20,000 mAh用、上ぶた式の20,000 mAh用" width="1920" height="1440" fetchpriority="high">
+                <figcaption>画像は設計データに基づくイメージです。色や画面表示は実物と異なります。</figcaption>
+            </figure>
+        </section>
+
+        <section class="fs-feature">
+            <div>
+                <p class="fs-kicker" lang="en">Features</p>
+                <h3>捜索対象を、<wbr>2点から1点へ。</h3>
+                <p>ルーターは内ポケット、バッテリーはカバンの底。その間をケーブルが横断する状況を、調布技研は配線の課題と捉えました。</p>
+                <p>FS050Wの背面にモバイルバッテリーを重ね、短いケーブルで接続。ケースに収めたまま、正面の窓から画面を確認でき、バッテリーのUSB-C端子からスマートフォンや対応するノートPCにも給電できます。</p>
+                <p class="fs-note">※ 2台をまとめても、重量は半分になりません。</p>
+            </div>
+            <figure>
+                <img src="parts.svg" width="328" height="436" loading="lazy" alt="前カバー式は背面トレー、バッテリー、仕切り板、FS050W、前カバーの順に重ねます">
+                <figcaption>前カバー式 10,000 mAh用の構造</figcaption>
+            </figure>
+        </section>
+
+        <section class="fs-collab">
+            <img src="hinatan.webp" width="1080" height="739" alt="ひなたん写真館のひなたん" loading="lazy">
+            <div>
+                <p class="fs-kicker" lang="en">Design collaboration</p>
+                <h3>調布技研 <span>×</span> ひなたん写真館</h3>
+                <p><strong>コスプレイヤーアイドルのひなたん</strong>が、前カバー式の2モデルをデザイン。ルーターの画面と電源ボタンがのぞく前カバーに、AirTagをしまえる背面トレーを組み合わせました。</p>
+                <p>10,000 mAh用では左側に、20,000 mAh用では上端に。バッテリーの形に合わせて、AirTagの居場所まで変えています。</p>
+                <a href="https://www.hinatan.net/#about">ひなたんのプロフィールを見る ↗</a>
+            </div>
+        </section>
+
+        <section id="lineup">
+            <p class="fs-kicker" lang="en">Lineup</p>
+            <h3>対応モデルと組み立てガイド</h3>
+            <p>お使いのCIO製モバイルバッテリーの製品名と、ケースの開き方でお選びください。全モデルがFS050Wに対応します。</p>
+            <div class="fs-models">
+                {% for model in page.models %}
+                <article class="fs-{{ model.id }}">
+                    <div class="fs-model-head">
+                        <img src="{{ model.id }}.svg" width="108" height="108" alt="">
+                        <h4>{{ model.type }}<br><b>{{ model.capacity }}</b> mAh用</h4>
+                    </div>
+                    <p class="fs-brand">{% if model.id == 'top' %}調布技研{% else %}調布技研 × ひなたん写真館{% endif %}</p>
+                    <dl>
+                        <dt>対応バッテリー</dt>
+                        <dd>CIO SMARTCOBY <wbr>{{ model.battery }}</dd>
+                        <dt>外形寸法（幅 × 高さ × 奥行）</dt>
+                        <dd>約 {{ model.dimensions }} mm</dd>
+                        <dt>タグ収納部</dt>
+                        <dd>{{ model.tag }}</dd>
+                    </dl>
+                    <a class="fs-button" href="assembly-{{ model.id }}.pdf" download aria-label="{{ model.type }} {{ model.capacity }} mAh用の組み立てガイドをダウンロード（PDF）">
+                        組み立てガイド（PDF）<i class="fa-solid fa-download" aria-hidden="true"></i>
+                    </a>
+                </article>
+                {% endfor %}
+            </div>
+            <div class="fs-all">
+                <a href="assembly.pdf" download>全3モデルの組み立てガイドをダウンロード</a>（PDF・A4 全3ページ・約1.4 MB）
+            </div>
+            <p class="fs-note">外形寸法は設計値です。タグの収納可否は突起を含む形状によって異なります。ルーター、モバイルバッテリー、タグは付属しません。</p>
+        </section>
+
+        <section class="fs-support">
+            <p class="fs-kicker" lang="en">Support</p>
+            <h3>組み立ての前に</h3>
+            <div class="fs-cable">
+                <img src="cable.svg" width="384" height="144" loading="lazy" alt="ストレート側の金属端子の先端からL字側の樹脂の端までが60 mmのケーブル">
+                <div>
+                    <h4>接続ケーブルの選び方</h4>
+                    <p>両端がUSB-Cで、片方がL字のフラットケーブルを使用します。ストレート側の金属端子の先端からL字側の樹脂の端までが60 mmのタイプです。L字側をFS050Wに接続してください。</p>
+                </div>
+            </div>
+            <dl class="fs-info">
+                <dt>同梱物</dt>
+                <dd>前カバー式は前カバー、背面トレー、仕切り板、ネジ。上ぶた式はケース本体、ふた、ネジ。組み立てにはネジに合う手回しドライバーをご用意ください。</dd>
+                <dt>試験頒布</dt>
+                <dd><a href="/events/#c109">コミックマーケット109 2日目 東7ホール W02a</a> で各2,000円。会場では接続ケーブルをおまけでお付けします。</dd>
+                <dt>お問い合わせ</dt>
+                <dd><span>前カバー式　<a href="https://x.com/hinatan_net">@hinatan_net</a></span>　<span>上ぶた式　<a href="https://x.com/homelith">@homelith</a></span></dd>
+            </dl>
+            <p class="fs-note">充電・給電の可否や出力は、接続する機器、ケーブル、同時に使う端子によって異なります。組み立て前にガイドの注意事項と各機器の取扱説明書をご確認ください。</p>
+        </section>
+    </main>
+</div>

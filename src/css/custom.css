@@ -275,3 +275,388 @@ main h3.newsrelease-title {
     margin: auto;
   }
 }
+
+/* FS050W対応キャリングケース */
+#container:has(.fs-case, .fs-teaser) > header {
+  background: #fff;
+}
+
+.fs-case, .fs-teaser {
+  max-width: 1240px;
+  margin-inline: auto;
+  color: #152f40;
+  font-size: clamp(16px, 1.3vw, 18px);
+  line-height: 1.95;
+}
+
+.fs-case section {
+  padding-block: clamp(40px, 5vw, 76px);
+  margin: 0;
+  scroll-margin-top: 72px;
+}
+
+.fs-case h2, .fs-case h3, .fs-case h4, .fs-teaser h3 {
+  display: block;
+  margin: 0;
+  border: 0;
+  letter-spacing: .02em;
+  line-height: 1.45;
+  color: inherit;
+  word-break: auto-phrase;
+}
+
+.fs-case h3, .fs-teaser h3 {
+  font-size: clamp(25px, 2.6vw, 38px);
+}
+
+.fs-case h4 {
+  font-size: 1.18em;
+}
+
+.fs-case p {
+  margin: 1em 0 0;
+}
+
+.fs-case a, .fs-teaser a {
+  color: #006b79;
+  font-weight: 600;
+  text-underline-offset: .24em;
+}
+
+.fs-case .fs-kicker {
+  display: flex;
+  align-items: center;
+  gap: .8em;
+  margin: 0 0 13px;
+  color: #007381;
+  font: 700 15px/1.4 "Reddit Sans", "Noto Sans JP", sans-serif;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.fs-kicker::before {
+  content: "";
+  width: 36px;
+  height: 3px;
+  background: var(--primary-color);
+}
+
+.fs-case .fs-hero, .fs-feature, .fs-collab, .fs-cable, .fs-teaser {
+  display: grid;
+  grid-template-columns: 45% 51%;
+  align-items: center;
+  gap: 4%;
+}
+
+.fs-case .fs-hero {
+  padding-top: 28px;
+  border-bottom: 1px solid #d1dfe3;
+}
+
+.fs-hero h2 {
+  font-size: clamp(34px, 4.25vw, 59px);
+  letter-spacing: -.035em;
+  line-height: 1.36;
+  font-weight: 800;
+}
+
+.fs-hero .fs-name {
+  font-size: clamp(17px, 1.58vw, 22px);
+  font-weight: 600;
+  max-width: 18em;
+  line-height: 1.7;
+}
+
+.fs-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px 22px;
+  font-size: 15px;
+  margin-top: 32px;
+}
+
+.fs-case a.fs-button {
+  background: #15374b;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  padding: .8em 1.25em;
+  text-decoration: none;
+  font-size: 16px;
+  border-radius: 3px;
+}
+
+.fs-case a.fs-button:hover, .fs-case a.fs-button:focus-visible {
+  background: #006b79;
+}
+
+.fs-button span, .fs-button i {
+  color: #83f3fb;
+}
+
+.fs-case .fs-note, .fs-case figcaption {
+  font-size: 14px;
+  color: #526570;
+  line-height: 1.7;
+}
+
+.fs-case figcaption {
+  margin-top: 10px;
+}
+
+.fs-hero figure img {
+  width: 100%;
+}
+
+.fs-feature {
+  grid-template-columns: 54% 40%;
+  gap: 6%;
+}
+
+.fs-feature figure {
+  text-align: center;
+  padding-block: 26px;
+  background: #eff8fb;
+}
+
+.fs-feature img {
+  width: min(82%, 310px);
+}
+
+.fs-case .fs-collab {
+  padding: 0;
+  grid-template-columns: 40% 1fr;
+  background: #fff3f6;
+}
+
+.fs-collab > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fs-collab > div {
+  padding: 38px 8% 38px 0;
+}
+
+.fs-collab h3 span, .fs-collab .fs-kicker, .fs-collab a {
+  color: #a32b62;
+}
+
+.fs-collab .fs-kicker::before {
+  background: #ee92b6;
+}
+
+.fs-collab a {
+  display: inline-block;
+  margin-top: 1em;
+  font-size: .9em;
+}
+
+.fs-models {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 36px;
+}
+
+.fs-slim { --model-color: #57cafa; }
+.fs-trio { --model-color: #ff89bc; }
+.fs-top { --model-color: #ffda21; }
+
+.fs-models article {
+  display: flex;
+  flex-direction: column;
+  border-top: 5px solid var(--model-color);
+  padding: 24px clamp(14px, 1.65vw, 24px);
+  background: #f5f8fa;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.fs-model-head {
+  display: flex;
+  align-items: center;
+  gap: 5%;
+}
+
+.fs-model-head img {
+  width: 31%;
+}
+
+.fs-model-head h4 {
+  font-size: clamp(16px, 1.38vw, 20px);
+}
+
+.fs-model-head b {
+  font: 800 1.62em "Reddit Sans", sans-serif;
+}
+
+.fs-models .fs-brand {
+  font-size: 15px;
+  font-weight: 600;
+  margin: 16px 0 0;
+}
+
+.fs-models dl {
+  flex: 1;
+  border-top: 1px solid #d1dfe3;
+  margin: 16px 0 24px;
+}
+
+.fs-models dt {
+  font-size: 14px;
+  margin: 14px 0 2px;
+  color: #526570;
+}
+
+.fs-models dd {
+  font-weight: 600;
+}
+
+.fs-models a.fs-button {
+  padding-inline: 1em;
+  font-size: 15px;
+  gap: .3em;
+}
+
+.fs-all {
+  margin-top: 24px;
+  font-size: 16px;
+}
+
+.fs-support {
+  border-top: 1px solid #d1dfe3;
+}
+
+.fs-cable {
+  grid-template-columns: 36% 1fr;
+  gap: 6%;
+  margin-block: 36px;
+}
+
+.fs-cable img {
+  justify-self: center;
+}
+
+.fs-info {
+  display: grid;
+  grid-template-columns: 22% 1fr;
+}
+
+.fs-info dt, .fs-info dd {
+  border-top: 1px solid #d1dfe3;
+  padding: 1em;
+}
+
+.fs-info dt {
+  background: #f5f8fa;
+  font-weight: bold;
+}
+
+.fs-teaser {
+  margin-bottom: 3rem;
+}
+
+@media (max-width: 940px) {
+  .fs-models {
+    grid-template-columns: 1fr;
+  }
+
+  .fs-models article {
+    display: grid;
+    grid-template-columns: 43% 1fr;
+    align-items: center;
+    column-gap: 5%;
+  }
+
+  .fs-models dl {
+    grid-row: 1 / 4;
+    grid-column: 2;
+    border: 0;
+    margin: 0;
+  }
+
+  .fs-models .fs-brand {
+    margin: 10px 0;
+  }
+}
+
+@media (max-width: 790px) {
+  .fs-case, .fs-teaser {
+    margin-top: 74px;
+  }
+
+  .fs-case .fs-hero, .fs-feature, .fs-case .fs-collab, .fs-cable, .fs-teaser {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .fs-hero h2 {
+    font-size: clamp(29px, 8.7vw, 48px);
+  }
+
+  .fs-case .fs-hero {
+    padding-top: 16px;
+  }
+
+  .fs-actions {
+    margin-top: 22px;
+    gap: 14px;
+    font-size: 14px;
+  }
+
+  .fs-actions a.fs-button {
+    font-size: 14px;
+    padding-inline: .9em;
+    gap: .6em;
+  }
+
+  .fs-collab h3 {
+    font-size: clamp(19px, 6vw, 28px);
+  }
+
+  .fs-collab > img {
+    height: auto;
+  }
+
+  .fs-collab > div {
+    padding: 0 6% 28px;
+  }
+
+  .fs-info {
+    display: block;
+  }
+
+  .fs-info dt, .fs-info dd {
+    padding: .65em .9em;
+    border: 0;
+  }
+
+  .fs-info dd span {
+    display: inline-block;
+  }
+
+  .fs-info dd {
+    margin-bottom: 1em;
+  }
+}
+
+@media (max-width: 640px) {
+  .fs-models article {
+    display: block;
+    padding: 20px;
+  }
+
+  .fs-models dl {
+    margin: 10px 0 20px;
+    border-top: 1px solid #d1dfe3;
+  }
+
+  .fs-model-head h4 {
+    font-size: min(4.85vw, 19px);
+  }
+}
